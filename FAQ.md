@@ -59,3 +59,8 @@ JarsLink的一个模块可以加载多个Jar包。JarsLink的模块不需要依�
 
 如果使用过程中感觉有某个功能很重要而当前框架中没有，那么可以也可以提交issue反馈给我们，如果确实有必要，我们会加到开发日程尽快添加该功能。
 
+# 有没有交流群
+
+建了一个钉钉群
+
+![http://ifeve.com/wp-content/uploads/2018/03/IMG_0244.jpg](http://ifeve.com/wp-content/uploads/2018/03/IMG_0244.jpg)
