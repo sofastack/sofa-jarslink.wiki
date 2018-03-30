@@ -2,7 +2,7 @@
 
 OSGI比较重，JarsLink更轻量级。OSGI的依赖关系是网状的，JarsLink是扁平化的，共用一个父类加载器。OSGI的每个模块可以申明我依赖哪些Class，输出哪些Class。JarsLink一个模块可以加载多个JAR包，OSGI的一个bundle只有一个JAR包。
 
-# JarsLink的缺点是什么？为什么不能用于核心应用？
+# JarsLink的缺点是什么？
 
 目前还没有实现资源隔离，用在核心应用也担心互相影响，比如A模块写了死循环，影响到B模块。JarsLink可以实现了完全的类隔离，每个模块需要依赖自己的Class，这里面会有重复依赖的问题，导致JVM加载大量重复的Class。
 
