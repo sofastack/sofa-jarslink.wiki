@@ -1,4 +1,4 @@
-Welcome to the JarsLink wiki!
+Welcome to the JarsLink 1.0 wiki!
 
 - [如何使用](https://github.com/alibaba/jarslink/wiki/如何使用)
 - [高级特性](https://github.com/alibaba/jarslink/wiki/高级特性)
