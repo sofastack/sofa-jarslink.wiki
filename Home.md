@@ -1,4 +1,4 @@
-** Jarslink 2.0 文档请[参考链接](http://www.sofastack.tech/sofa-boot/docs/sofa-jarslink-jarslink-readme)**
+**Jarslink 2.0 文档请[参考链接](http://www.sofastack.tech/sofa-boot/docs/sofa-jarslink-jarslink-readme)**
 
 Welcome to the JarsLink 1.0 wiki!
 
